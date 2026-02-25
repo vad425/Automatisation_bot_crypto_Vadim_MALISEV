@@ -8,6 +8,8 @@ J’ai testé cette stratégie sur plusieurs cryptomonnaies, mais principalement
 Elle semble réaliser des profits sur les données passées ; j’ai donc voulu vérifier si mon modèle restait valable en conditions réelles et mieux comprendre les mécanismes d’automatisation.
 
 
+
+
 Good morning, members of the jury,
 
 My name is Vadim Malisev. I am currently in my third year at Sorbonne University, pursuing a Bachelor's degree in Mathematics and Computer Science.
